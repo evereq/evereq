@@ -17,14 +17,16 @@
   - https://github.com/ever-co/ever-demand (eCommerce Platform) - 🌟1900+  
   - https://github.com/ever-co/ever-traduora (Translations Management) - 🌟2100+  
   - https://github.com/ever-co/ever-rec (Screen Capture, Screen Recording) - **HOT! 🔥🔥🔥**  
+
+🏆 Our main website: https://ever.co
   
-💪 Co-founder @ IT Dev Shop - see https://ever.tech and [Hire Us at Upwork](https://upwork.com/ag/ever).
+💪 Co-founder @ IT Dev Shop - see https://ever.tech and [Hire Us at Upwork](https://www.upwork.com/agencies/ever).
 
 💰 Have a project you'd like me to work on? [Hire Me at Upwork](https://upwork.com/fl/ever).  
 
 🤝 Looking for a long-term contractor, part-time, or full-time tech leader? [Connect with me on LinkedIn](https://linkedin.com/in/evereq).
 
-🏆 <b>GitHub Awards</b>
+🥇 <b>GitHub Awards</b>
 
 ![Github Trophy](https://trophy-github.ever.co/?username=evereq&theme=darkhub)
 
