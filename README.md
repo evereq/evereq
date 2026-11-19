@@ -10,9 +10,9 @@
 
 💝 Co-author / Owner / Maintainer of multiple OSS projects:
 
-  - https://github.com/ever-co/ever-works (An open agentic runtime) - **HOT! 🔥🔥🔥**
-  - https://github.com/ever-co/ever-gauzy (ERP/CRM/HRM Platform) - 🌟8600+  :rocket: :rocket: :rocket: 
-  - https://github.com/ever-co/ever-teams (Work and Project Management) - 🌟600+ **NEW! 🎆🎆🎆**  
+  - https://github.com/ever-co/ever-works (An open agentic runtime) - **VERY HOT! 🔥🔥🔥**
+  - https://github.com/ever-co/ever-gauzy (ERP/CRM/HRM Platform) - 🌟8800+  :rocket: :rocket: :rocket: 
+  - https://github.com/ever-co/ever-teams (Work and Project Management) - 🌟600+ **🎆🎆🎆**  
   - https://github.com/ever-co/ever-demand (eCommerce Platform) - 🌟1900+  
   - https://github.com/ever-co/ever-traduora (Translations Management) - 🌟2100+  
   - https://github.com/ever-co/ever-rec (Screen Capture, Screen Recording) - **HOT! 🔥**  
