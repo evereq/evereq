@@ -33,7 +33,9 @@
 
 ⭐ <b>GitHub Stars</b>
 
-![Evereq's github stats](https://evereq-github-stats.vercel.app/api?username=evereq&show_icons=true&title_color=fff&icon_color=79ff97&text_color=9f9f9f&bg_color=151515)
+[![Ever Star History Chart](https://stats-github.ever.co/svg?repos=ever-co/*&type=date&legend=top-left&theme=dark)](https://stats-github.ever.co/#ever-co/*&type=date&legend=top-left&theme=dark)
+
+![Evereq's Personal Github stats](https://evereq-github-stats.vercel.app/api?username=evereq&show_icons=true&title_color=fff&icon_color=79ff97&text_color=9f9f9f&bg_color=151515)
 
 ![Visitors](https://visitor-badge.laobi.icu/badge?page_id=evereq)
 
