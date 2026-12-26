@@ -1,0 +1,49 @@
+name: Refresh GitHub stats
+
+on:
+  schedule:
+    - cron: '17 4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Fetch the card outside GitHub's image proxy
+        run: |
+          curl --fail --silent --show-error --retry 2 --max-time 45 --max-filesize 100000 \
+            'https://evereq-github-stats.vercel.app/api?username=evereq&show_icons=true&title_color=fff&icon_color=79ff97&text_color=9f9f9f&bg_color=151515' -o github-stats.svg
+
+      - name: Check for a complete stats card
+        shell: python
+        run: |
+          import re
+          from pathlib import Path
+          from xml.etree import ElementTree
+
+          # The service can return an error card even with HTTP 200.
+          path = Path("github-stats.svg")
+          svg = path.read_text(encoding="utf-8")
+          root = ElementTree.fromstring(svg)
+          ns = "{http://www.w3.org/2000/svg}"
+          stars = root.findtext(f".//{ns}text[@data-testid='stars']", default="").strip()
+          if root.tag != ns + "svg" or not re.fullmatch(r"\d+(?:\.\d+)?[kmb]?", stars, re.I):
+              raise SystemExit("Missing star count. Keeping the last good card.")
+          lines = [line.rstrip() for line in svg.splitlines() if line.strip()]
+          path.write_text("\n".join(lines) + "\n", encoding="utf-8")
+
+      - name: Publish only if the card changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          file="repos/$GITHUB_REPOSITORY/contents/github-stats.svg"
+          sha=$(gh api "$file" --jq .sha)
+          if [[ $(git hash-object github-stats.svg) != "$sha" ]]; then
+            gh api --method PUT "$file" --silent \
+              -f message="Refresh GitHub stats" -f sha="$sha" \
+              -f content="$(base64 -w0 github-stats.svg)"
+          fi
