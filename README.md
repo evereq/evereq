@@ -8,7 +8,7 @@
 [![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/evereq)
 [![Facebook](https://img.shields.io/badge/facebook-%231877F2.svg?&style=for-the-badge&logo=facebook&logoColor=white)](https://facebook.com/evereq) 
 
-💝 Co-author / Owner / Maintainer of multiple OSS projects:
+💝 Author / Owner / Maintainer of multiple OSS projects:
 
   - https://github.com/ever-co/ever-works (An open agentic runtime) - **VERY HOT! 🔥🔥🔥**
   - https://github.com/ever-co/ever-gauzy (ERP/CRM/HRM Platform) - 🌟8800+  :rocket: :rocket: :rocket: 
@@ -19,11 +19,11 @@
 
   Total: 🌟14000+ stars!
 
-🏆 Our main website: https://ever.co
+🏆 Product website: https://ever.co
   
-💪 Co-founder @ IT Dev Shop - see https://ever.tech and [Hire Us at Upwork](https://www.upwork.com/agencies/ever).
+💪 Founder @ IT Dev Shop - see https://ever.tech and [Hire Us at Upwork](https://www.upwork.com/agencies/ever).
 
-💰 Have a project you'd like me to work on? [Hire Me at Upwork](https://upwork.com/fl/ever).  
+💰 Have a project you'd like me to work on? [Hire Me at Upwork](https://www.upwork.com/freelancers/ever).
 
 🤝 Looking for a long-term contractor, part-time, or full-time tech leader? [Connect with me on LinkedIn](https://linkedin.com/in/evereq).
 
